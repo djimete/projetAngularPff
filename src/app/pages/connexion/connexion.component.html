@@ -1,0 +1,8 @@
+<form [formGroup]="loginForm" >
+  <label for="login">login</label>
+  <input  formControlName="login" placeholder="entrer votre login"><br>
+
+  <label for="login">mot de pass</label>
+  <input  formControlName="password" type="password"  placeholder="entrer votre login"><br>
+<button type="button" (click)="connexion()">connecter</button>
+</form>
